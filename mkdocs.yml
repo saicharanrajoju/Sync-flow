@@ -1,0 +1,55 @@
+site_name: SyncFlow - ETL Pipeline
+site_description: Modern ETL pipeline for large-scale data processing using Apache Spark, Airflow and Azure Data Lake
+site_author: Sai Charan Rajoju
+site_url: https://github.com/saicharanrajoju/syncflow
+
+# Repository
+repo_name: syncflow
+repo_url: https://github.com/saicharanrajoju/syncflow
+edit_uri: edit/main/docs/
+
+# Configuration
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: blue
+      accent: light-blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: light-blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+# Plugins
+plugins:
+  - search
+  - mermaid2:
+      arguments:
+        theme: base
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - 🏠 Home: index.md
+  - 🚀 Quick Start: quick_start.md
+  - 🏗️ Architecture: architecture.md
+  - 🔧 ETL Pipeline: etl_pipeline.md
+  - 🎛️ Orchestration: airflow.md
