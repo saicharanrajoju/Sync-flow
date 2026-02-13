@@ -111,7 +111,3 @@ Trigger the `SyncFlow_ETL` DAG from the Airflow UI to execute an end-to-end pipe
 
 For technical support or feature requests, please contact the Data Engineering team.
 
-## License
-
-Copyright (c) 2024 SyncFlow. All rights reserved.
-This project is licensed under the MIT License.
