@@ -107,7 +107,4 @@ pytest
 ### Integration Testing
 Trigger the `SyncFlow_ETL` DAG from the Airflow UI to execute an end-to-end pipeline run. validation of output data should be performed against the `analytics` container in ADLS.
 
-## Support
-
-For technical support or feature requests, please contact the Data Engineering team.
 
